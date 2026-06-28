@@ -1,0 +1,21 @@
+{
+  "version": "agid-tests-v1",
+  "fixturesUseSyntheticDataOnly": true,
+  "countryCode": "US",
+  "cases": [
+    {
+      "id": "us-breadcrumb-reconstruction",
+      "input": {
+        "agid": "AGID-US-SYNTHETIC-001"
+      },
+      "expected": {
+        "status": "pass",
+        "personalAddressReturned": false
+      }
+    },
+    {
+      "id": "us-postal-status",
+      "expected": "postal-code-available-reliable-api"
+    }
+  ]
+}

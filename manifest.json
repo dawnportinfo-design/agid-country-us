@@ -1,0 +1,25 @@
+{
+  "version": "agid-pack-manifest-v1",
+  "repository": "agid-country-us",
+  "owner": "dawnportinfo-design",
+  "status": "seeded",
+  "createdFor": "AGID staged public repository rollout",
+  "storesPersonalAddressMaterial": false,
+  "heavyDataPolicy": "external-content-addressed-packs",
+  "defaultBranch": "main",
+  "kind": "country-pack",
+  "countryCode": "US",
+  "countryName": "United States",
+  "postalStatus": "postal-code-available-reliable-api",
+  "addressModel": [
+    "country",
+    "state",
+    "county",
+    "municipality",
+    "street",
+    "delivery_point",
+    "unit"
+  ],
+  "splitStatus": "country-parent-plus-child-repositories-planned",
+  "publicationStage": "seeded-for-review"
+}
